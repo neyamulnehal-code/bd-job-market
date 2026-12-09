@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bangladesh job ads: what employers ask for</title>
+  <meta name="description" content="Analysis of 5,549 BDJobs job ads: which skills, locations and experience levels Bangladeshi employers ask for, and what data analyst ads want.">
+  <link rel="icon" href="data:,">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,800&family=Manrope:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="mast">
+    <div class="in">
+      <div class="mast-top"><span class="dot" aria-hidden="true"></span><span id="brand">Data analysis project</span>
+        <nav class="links" id="links" aria-label="Project links"></nav></div>
+      <div class="mast-name">The Job Board Report</div>
+      <div class="mast-line" id="mast-line">Bangladesh job ads · loading</div>
+    </div>
+  </header>
+
+  <main class="in">
+    <div id="err" class="err" hidden></div>
+
+    <section class="hero">
+      <div class="hero-t">
+        <p class="kick">Project 04 · job market</p>
+        <h1 id="hero-title">What Bangladeshi employers ask for</h1>
+        <p class="lead" id="hero-text">Loading the results.</p>
+      </div>
+      <div class="facts" id="facts"></div>
+    </section>
+
+    <section class="cols">
+      <div class="col-main">
+        <div class="box">
+          <div class="bh"><h2>Skills in the ads</h2>
+            <div class="seg" id="seg-mode" role="group" aria-label="Which ads"></div></div>
+          <label class="srch"><span class="sr">Search skills</span><input id="q" type="search" placeholder="Search a skill, for example SQL" autocomplete="off"></label>
+          <p class="small" id="mode-note"></p>
+          <div id="skills"></div>
+          <p class="small">A skill counts once per ad when its words appear in the ad's title or text fields. "Communication or English" matches either word, so it counts many ads.</p>
+        </div>
+      </div>
+      <aside class="col-side">
+        <div class="box mine" aria-live="polite">
+          <h2>Your skills</h2>
+          <p class="small">Tick "I have it" on the skills you already know.</p>
+          <div id="mine"></div>
+        </div>
+      </aside>
+    </section>
+
+    <section class="two">
+      <div class="box">
+        <div class="bh"><h2>Where the jobs are</h2>
+          <div class="seg" id="seg-loc" role="group" aria-label="Location view"></div></div>
+        <div id="locs"></div>
+        <p class="small" id="loc-note"></p>
+      </div>
+      <div class="box">
+        <h2>How much experience</h2>
+        <p class="small">Pick how much experience you have to see how many ads you meet the minimum for.</p>
+        <div class="seg wrap" id="seg-exp" role="group" aria-label="Your experience"></div>
+        <div class="exp-res" id="exp-res" aria-live="polite"></div>
+        <div id="exp-bar"></div>
+        <p class="small" id="exp-note"></p>
+      </div>
+    </section>
+
+    <section class="box">
+      <h2>When the ads were posted</h2>
+      <p class="small" id="month-text"></p>
+      <div class="read" id="m-read" aria-live="polite"></div>
+      <div id="months"></div>
+    </section>
+
+    <section class="band">
+      <div>
+        <h2>What to do next</h2>
+        <p class="rec" id="rec-text"></p>
+      </div>
+      <p class="limit" id="limit-text"></p>
+    </section>
+  </main>
+
+  <footer class="foot"><div class="in">Source: BDJobs job listings, a one-day snapshot of open ads published on Kaggle by aryanrahman. Built with plain HTML, CSS and JavaScript from the notebook's CSV files.</div></footer>
+
+  <script src="vendor/papaparse.min.js"></script>
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

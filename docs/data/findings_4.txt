@@ -1,0 +1,5 @@
+1. Across 5,549 ads, the five most-mentioned skills are: English communication (51.6%), Accounting (15.5%), Bangla typing / office (15.3%), Excel (15.2%), Digital marketing (9.9%).
+2. The most common location is 'dhaka' with 1,226 ads.
+3. 23.1% of ads with a readable experience number ask for at most 1 year; 18.4% ask for more than 5 years (first number in the text is used as the minimum).
+4. In data / analyst ads the top skills are: English communication (63.4%), Data analysis (51.2%), Machine learning (34.1%).
+Limit: skill counts show what ads mention, not what employers test. Ads are not de-duplicated, and a single company can post many near-identical ads.
